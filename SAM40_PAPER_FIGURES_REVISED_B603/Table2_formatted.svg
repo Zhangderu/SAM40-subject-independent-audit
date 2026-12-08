@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="411.653281pt" viewBox="0 0 628.2 411.653281" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T14:13:33.437939</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 411.653281 
+L 628.2 411.653281 
+L 628.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 7.2 79.890625 
+L 123.822 79.890625 
+L 123.822 58.290625 
+L 7.2 58.290625 
+z
+" style="fill: #e8f0f6; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="71.428516" transform="rotate(-0 65.511 71.428516)">Contrast</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 123.822 79.890625 
+L 326.376 79.890625 
+L 326.376 58.290625 
+L 123.822 58.290625 
+z
+" style="fill: #e8f0f6; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="71.428867" transform="rotate(-0 225.099 71.428867)">Configuration</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 326.376 79.890625 
+L 424.584 79.890625 
+L 424.584 58.290625 
+L 326.376 58.290625 
+z
+" style="fill: #e8f0f6; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="71.428867" transform="rotate(-0 375.48 71.428867)">Exceedances</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 424.584 79.890625 
+L 510.516 79.890625 
+L 510.516 58.290625 
+L 424.584 58.290625 
+z
+" style="fill: #e8f0f6; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="71.428516" transform="rotate(-0 467.55 71.428516)">p (raw)</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 510.516 79.890625 
+L 621 79.890625 
+L 621 58.290625 
+L 510.516 58.290625 
+z
+" style="fill: #e8f0f6; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="71.428516" transform="rotate(-0 565.758 71.428516)">p (max-stat)</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 7.2 101.490625 
+L 123.822 101.490625 
+L 123.822 79.890625 
+L 7.2 79.890625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="93.028516" transform="rotate(-0 65.511 93.028516)">EEG - 50%</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 123.822 101.490625 
+L 326.376 101.490625 
+L 326.376 79.890625 
+L 123.822 79.890625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="93.028867" transform="rotate(-0 225.099 93.028867)">Time / RAW</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 326.376 101.490625 
+L 424.584 101.490625 
+L 424.584 79.890625 
+L 326.376 79.890625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="93.028516" transform="rotate(-0 375.48 93.028516)">394</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 424.584 101.490625 
+L 510.516 101.490625 
+L 510.516 79.890625 
+L 424.584 79.890625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="93.028516" transform="rotate(-0 467.55 93.028516)">0.6540</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 510.516 101.490625 
+L 621 101.490625 
+L 621 79.890625 
+L 510.516 79.890625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="93.028516" transform="rotate(-0 565.758 93.028516)">0.9801</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 7.2 123.090625 
+L 123.822 123.090625 
+L 123.822 101.490625 
+L 7.2 101.490625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="114.628516" transform="rotate(-0 65.511 114.628516)">EEG - 50%</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 123.822 123.090625 
+L 326.376 123.090625 
+L 326.376 101.490625 
+L 123.822 101.490625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="114.628867" transform="rotate(-0 225.099 114.628867)">Time / PCA64</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 326.376 123.090625 
+L 424.584 123.090625 
+L 424.584 101.490625 
+L 326.376 101.490625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="114.628516" transform="rotate(-0 375.48 114.628516)">472</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 424.584 123.090625 
+L 510.516 123.090625 
+L 510.516 101.490625 
+L 424.584 101.490625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="114.628516" transform="rotate(-0 467.55 114.628516)">0.7831</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 510.516 123.090625 
+L 621 123.090625 
+L 621 101.490625 
+L 510.516 101.490625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="114.628516" transform="rotate(-0 565.758 114.628516)">0.9901</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 7.2 144.690625 
+L 123.822 144.690625 
+L 123.822 123.090625 
+L 7.2 123.090625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="136.228516" transform="rotate(-0 65.511 136.228516)">EEG - 50%</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 123.822 144.690625 
+L 326.376 144.690625 
+L 326.376 123.090625 
+L 123.822 123.090625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="136.228516" transform="rotate(-0 225.099 136.228516)">Frequency / RAW</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 326.376 144.690625 
+L 424.584 144.690625 
+L 424.584 123.090625 
+L 326.376 123.090625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="136.228516" transform="rotate(-0 375.48 136.228516)">247</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 424.584 144.690625 
+L 510.516 144.690625 
+L 510.516 123.090625 
+L 424.584 123.090625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="136.228516" transform="rotate(-0 467.55 136.228516)">0.4106</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 510.516 144.690625 
+L 621 144.690625 
+L 621 123.090625 
+L 510.516 123.090625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="136.228516" transform="rotate(-0 565.758 136.228516)">0.8874</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 7.2 166.290625 
+L 123.822 166.290625 
+L 123.822 144.690625 
+L 7.2 144.690625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="157.828516" transform="rotate(-0 65.511 157.828516)">EEG - 50%</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 123.822 166.290625 
+L 326.376 166.290625 
+L 326.376 144.690625 
+L 123.822 144.690625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="157.828516" transform="rotate(-0 225.099 157.828516)">Frequency / PCA64</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 326.376 166.290625 
+L 424.584 166.290625 
+L 424.584 144.690625 
+L 326.376 144.690625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="157.828516" transform="rotate(-0 375.48 157.828516)">561</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 424.584 166.290625 
+L 510.516 166.290625 
+L 510.516 144.690625 
+L 424.584 144.690625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="157.828516" transform="rotate(-0 467.55 157.828516)">0.9305</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 510.516 166.290625 
+L 621 166.290625 
+L 621 144.690625 
+L 510.516 144.690625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="157.828516" transform="rotate(-0 565.758 157.828516)">1.0000</text>
+    </g>
+    <g id="patch_27">
+     <path d="M 7.2 187.890625 
+L 123.822 187.890625 
+L 123.822 166.290625 
+L 7.2 166.290625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="179.428516" transform="rotate(-0 65.511 179.428516)">EEG - 50%</text>
+    </g>
+    <g id="patch_28">
+     <path d="M 123.822 187.890625 
+L 326.376 187.890625 
+L 326.376 166.290625 
+L 123.822 166.290625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="179.428867" transform="rotate(-0 225.099 179.428867)">Time-frequency / RAW</text>
+    </g>
+    <g id="patch_29">
+     <path d="M 326.376 187.890625 
+L 424.584 187.890625 
+L 424.584 166.290625 
+L 326.376 166.290625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="179.428516" transform="rotate(-0 375.48 179.428516)">271</text>
+    </g>
+    <g id="patch_30">
+     <path d="M 424.584 187.890625 
+L 510.516 187.890625 
+L 510.516 166.290625 
+L 424.584 166.290625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_29">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="179.428516" transform="rotate(-0 467.55 179.428516)">0.4503</text>
+    </g>
+    <g id="patch_31">
+     <path d="M 510.516 187.890625 
+L 621 187.890625 
+L 621 166.290625 
+L 510.516 166.290625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_30">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="179.428516" transform="rotate(-0 565.758 179.428516)">0.9189</text>
+    </g>
+    <g id="patch_32">
+     <path d="M 7.2 209.490625 
+L 123.822 209.490625 
+L 123.822 187.890625 
+L 7.2 187.890625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="201.028516" transform="rotate(-0 65.511 201.028516)">EEG - 50%</text>
+    </g>
+    <g id="patch_33">
+     <path d="M 123.822 209.490625 
+L 326.376 209.490625 
+L 326.376 187.890625 
+L 123.822 187.890625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="201.028867" transform="rotate(-0 225.099 201.028867)">Time-frequency / PCA64</text>
+    </g>
+    <g id="patch_34">
+     <path d="M 326.376 209.490625 
+L 424.584 209.490625 
+L 424.584 187.890625 
+L 326.376 187.890625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_33">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="201.028516" transform="rotate(-0 375.48 201.028516)">125</text>
+    </g>
+    <g id="patch_35">
+     <path d="M 424.584 209.490625 
+L 510.516 209.490625 
+L 510.516 187.890625 
+L 424.584 187.890625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="201.028516" transform="rotate(-0 467.55 201.028516)">0.2086</text>
+    </g>
+    <g id="patch_36">
+     <path d="M 510.516 209.490625 
+L 621 209.490625 
+L 621 187.890625 
+L 510.516 187.890625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_35">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="201.028516" transform="rotate(-0 565.758 201.028516)">0.6672</text>
+    </g>
+    <g id="patch_37">
+     <path d="M 7.2 231.090625 
+L 123.822 231.090625 
+L 123.822 209.490625 
+L 7.2 209.490625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_36">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="222.628867" transform="rotate(-0 65.511 222.628867)">EEG - order</text>
+    </g>
+    <g id="patch_38">
+     <path d="M 123.822 231.090625 
+L 326.376 231.090625 
+L 326.376 209.490625 
+L 123.822 209.490625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_37">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="222.628867" transform="rotate(-0 225.099 222.628867)">Time / RAW</text>
+    </g>
+    <g id="patch_39">
+     <path d="M 326.376 231.090625 
+L 424.584 231.090625 
+L 424.584 209.490625 
+L 326.376 209.490625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_38">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="222.628516" transform="rotate(-0 375.48 222.628516)">475</text>
+    </g>
+    <g id="patch_40">
+     <path d="M 424.584 231.090625 
+L 510.516 231.090625 
+L 510.516 209.490625 
+L 424.584 209.490625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_39">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="222.628516" transform="rotate(-0 467.55 222.628516)">0.7881</text>
+    </g>
+    <g id="patch_41">
+     <path d="M 510.516 231.090625 
+L 621 231.090625 
+L 621 209.490625 
+L 510.516 209.490625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_40">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="222.628516" transform="rotate(-0 565.758 222.628516)">0.9735</text>
+    </g>
+    <g id="patch_42">
+     <path d="M 7.2 252.690625 
+L 123.822 252.690625 
+L 123.822 231.090625 
+L 7.2 231.090625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_41">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="244.228867" transform="rotate(-0 65.511 244.228867)">EEG - order</text>
+    </g>
+    <g id="patch_43">
+     <path d="M 123.822 252.690625 
+L 326.376 252.690625 
+L 326.376 231.090625 
+L 123.822 231.090625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_42">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="244.228867" transform="rotate(-0 225.099 244.228867)">Time / PCA64</text>
+    </g>
+    <g id="patch_44">
+     <path d="M 326.376 252.690625 
+L 424.584 252.690625 
+L 424.584 231.090625 
+L 326.376 231.090625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_43">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="244.228516" transform="rotate(-0 375.48 244.228516)">521</text>
+    </g>
+    <g id="patch_45">
+     <path d="M 424.584 252.690625 
+L 510.516 252.690625 
+L 510.516 231.090625 
+L 424.584 231.090625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_44">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="244.228516" transform="rotate(-0 467.55 244.228516)">0.8642</text>
+    </g>
+    <g id="patch_46">
+     <path d="M 510.516 252.690625 
+L 621 252.690625 
+L 621 231.090625 
+L 510.516 231.090625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_45">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="244.228516" transform="rotate(-0 565.758 244.228516)">0.9868</text>
+    </g>
+    <g id="patch_47">
+     <path d="M 7.2 274.290625 
+L 123.822 274.290625 
+L 123.822 252.690625 
+L 7.2 252.690625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_46">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="265.828867" transform="rotate(-0 65.511 265.828867)">EEG - order</text>
+    </g>
+    <g id="patch_48">
+     <path d="M 123.822 274.290625 
+L 326.376 274.290625 
+L 326.376 252.690625 
+L 123.822 252.690625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_47">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="265.828516" transform="rotate(-0 225.099 265.828516)">Frequency / RAW</text>
+    </g>
+    <g id="patch_49">
+     <path d="M 326.376 274.290625 
+L 424.584 274.290625 
+L 424.584 252.690625 
+L 326.376 252.690625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_48">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="265.828516" transform="rotate(-0 375.48 265.828516)">400</text>
+    </g>
+    <g id="patch_50">
+     <path d="M 424.584 274.290625 
+L 510.516 274.290625 
+L 510.516 252.690625 
+L 424.584 252.690625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_49">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="265.828516" transform="rotate(-0 467.55 265.828516)">0.6639</text>
+    </g>
+    <g id="patch_51">
+     <path d="M 510.516 274.290625 
+L 621 274.290625 
+L 621 252.690625 
+L 510.516 252.690625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_50">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="265.828516" transform="rotate(-0 565.758 265.828516)">0.9056</text>
+    </g>
+    <g id="patch_52">
+     <path d="M 7.2 295.890625 
+L 123.822 295.890625 
+L 123.822 274.290625 
+L 7.2 274.290625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_51">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="287.428867" transform="rotate(-0 65.511 287.428867)">EEG - order</text>
+    </g>
+    <g id="patch_53">
+     <path d="M 123.822 295.890625 
+L 326.376 295.890625 
+L 326.376 274.290625 
+L 123.822 274.290625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_52">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="287.428516" transform="rotate(-0 225.099 287.428516)">Frequency / PCA64</text>
+    </g>
+    <g id="patch_54">
+     <path d="M 326.376 295.890625 
+L 424.584 295.890625 
+L 424.584 274.290625 
+L 326.376 274.290625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_53">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="287.428516" transform="rotate(-0 375.48 287.428516)">570</text>
+    </g>
+    <g id="patch_55">
+     <path d="M 424.584 295.890625 
+L 510.516 295.890625 
+L 510.516 274.290625 
+L 424.584 274.290625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_54">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="287.428516" transform="rotate(-0 467.55 287.428516)">0.9454</text>
+    </g>
+    <g id="patch_56">
+     <path d="M 510.516 295.890625 
+L 621 295.890625 
+L 621 274.290625 
+L 510.516 274.290625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_55">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="287.428516" transform="rotate(-0 565.758 287.428516)">0.9950</text>
+    </g>
+    <g id="patch_57">
+     <path d="M 7.2 317.490625 
+L 123.822 317.490625 
+L 123.822 295.890625 
+L 7.2 295.890625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_56">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="309.028867" transform="rotate(-0 65.511 309.028867)">EEG - order</text>
+    </g>
+    <g id="patch_58">
+     <path d="M 123.822 317.490625 
+L 326.376 317.490625 
+L 326.376 295.890625 
+L 123.822 295.890625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_57">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="309.028867" transform="rotate(-0 225.099 309.028867)">Time-frequency / RAW</text>
+    </g>
+    <g id="patch_59">
+     <path d="M 326.376 317.490625 
+L 424.584 317.490625 
+L 424.584 295.890625 
+L 326.376 295.890625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_58">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="309.028516" transform="rotate(-0 375.48 309.028516)">408</text>
+    </g>
+    <g id="patch_60">
+     <path d="M 424.584 317.490625 
+L 510.516 317.490625 
+L 510.516 295.890625 
+L 424.584 295.890625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_59">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="309.028516" transform="rotate(-0 467.55 309.028516)">0.6772</text>
+    </g>
+    <g id="patch_61">
+     <path d="M 510.516 317.490625 
+L 621 317.490625 
+L 621 295.890625 
+L 510.516 295.890625 
+z
+" style="fill: #ffffff; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_60">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="309.028516" transform="rotate(-0 565.758 309.028516)">0.9288</text>
+    </g>
+    <g id="patch_62">
+     <path d="M 7.2 339.090625 
+L 123.822 339.090625 
+L 123.822 317.490625 
+L 7.2 317.490625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_61">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="65.511" y="330.628867" transform="rotate(-0 65.511 330.628867)">EEG - order</text>
+    </g>
+    <g id="patch_63">
+     <path d="M 123.822 339.090625 
+L 326.376 339.090625 
+L 326.376 317.490625 
+L 123.822 317.490625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_62">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="225.099" y="330.628867" transform="rotate(-0 225.099 330.628867)">Time-frequency / PCA64</text>
+    </g>
+    <g id="patch_64">
+     <path d="M 326.376 339.090625 
+L 424.584 339.090625 
+L 424.584 317.490625 
+L 326.376 317.490625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_63">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="375.48" y="330.628516" transform="rotate(-0 375.48 330.628516)">318</text>
+    </g>
+    <g id="patch_65">
+     <path d="M 424.584 339.090625 
+L 510.516 339.090625 
+L 510.516 317.490625 
+L 424.584 317.490625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_64">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="467.55" y="330.628516" transform="rotate(-0 467.55 330.628516)">0.5281</text>
+    </g>
+    <g id="patch_66">
+     <path d="M 510.516 339.090625 
+L 621 339.090625 
+L 621 317.490625 
+L 510.516 317.490625 
+z
+" style="fill: #f6f8fa; stroke: #d0d9df; stroke-width: 0.4; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_65">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="565.758" y="330.628516" transform="rotate(-0 565.758 330.628516)">0.7964</text>
+    </g>
+   </g>
+   <g id="text_66">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="7.2" y="16.370625" transform="rotate(-0 7.2 16.370625)">Directional rating-permutation tests | B = 603</text>
+   </g>
+  </g>
+  <g id="text_67">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'" transform="translate(108.175 392.128438)">p = (exceedances + 1) / 604. Max-stat adjustment: six configurations within each contrast family.</text>
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'" transform="translate(204.283125 401.730625)">Fixed snapshot; not final 999-permutation results.</text>
+  </g>
+ </g>
+</svg>

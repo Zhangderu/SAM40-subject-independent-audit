@@ -1,0 +1,24 @@
+SAM40 PAPER FIGURES — REVISED PACKAGE
+
+STATUS: Fixed B=603 completed-permutation snapshot, not the planned 999 endpoint.
+No training, resampling, or new hypothesis tests were run. Existing statistics were checked and rendered.
+
+Figure 1. Conceptual evaluation design. EEG and task/trial order are parallel prediction branches evaluated on matched held-out participants and rating-pair targets. The separate rating-permutation branch summarizes previously executed full-pipeline runs. This schematic does not replace source-code and exchangeability auditing.
+
+Figure 2. (A) EEG-minus-task/trial-order pair-accuracy differences and (B) EEG pair accuracy across six configurations. Points are equal-weight participant means. Lines reproduce the frozen package's unadjusted 95% percentile bootstrap intervals (50,000 participant resamples, no model refitting). Shared LOSO training sets induce dependence not fully captured by these descriptive intervals. The contrast reference is zero; accuracy references are 50% and the observed order mean (54.47%). A negative point estimate does not by itself establish inferiority or equivalence.
+
+Figure S1. Rating-permutation reference distributions for EEG accuracy minus 50%. All six configurations are retained; common bins and axes are used. Orange lines mark observed statistics. p is the add-one directional value; p(max) uses a six-configuration max-stat reference within this family. Histograms are marginal, not the joint max-stat distribution.
+
+Figure S2. Rating-permutation reference distributions for EEG-minus-task/trial-order accuracy, plotted as in Figure S1. The rating-shuffle null is not a general test of equal algorithm performance or a conditional test of all EEG information beyond order. Neither this test nor a nonsignificant result establishes absence of stress information.
+
+Figure S3. Participant-level EEG-minus-order pair-accuracy differences in percentage points. Rows retain subject-ID order. Positive red values favor EEG descriptively; negative blue values favor order. No cellwise significance tests were conducted. Shared trials and LOSO training sets preclude treating cells as independent observations.
+
+Figure S4. Monte Carlo uncertainty for marginal permutation tail probabilities. Dots show add-one p estimates and horizontal segments reproduce 95% Clopper-Pearson intervals for null tail probabilities. These are not performance intervals and are not an analysis of convergence under repeated stopping decisions.
+
+Table 1. Observed performance and descriptive EEG-minus-order intervals. Percentages and percentage-point differences are distinguished. CSV and LaTeX contain source values and participant sign counts; formatted table pages show the core results.
+
+Table 2. Actual B, exceedance counts, add-one directional p and max-stat p. Full CSV includes existing Monte Carlo intervals. Adjustments apply separately to two families of six configurations, not globally to twelve tests.
+
+FILES: PDF and SVG are vector outputs; PNG is 400 dpi. Table CSV/LaTeX are editable. SOURCE_RESULTS.zip contains the exact frozen input. make_sam40_paper_figures.py reproduces the package with numpy, pandas and matplotlib. FIGURE_MANIFEST.json records the input SHA-256, permutation IDs, environment and limitations.
+
+LIMITS: Completion-based subset selection and cross-permutation protocol consistency remain audit issues. No equivalence, inferiority or between-representation inferential claims are established. Do not mix rating-pair accuracy with trial macro-F1/AUROC from the separate C-search experiment.

@@ -1,0 +1,16 @@
+{
+  "B": 603,
+  "metric": "pair_accuracy",
+  "aggregation": "equal-weight mean over 40 subjects",
+  "multiplicity": "directional max-stat within each family of six configurations",
+  "bootstrap": "50000 paired subject resamples; unadjusted percentile intervals",
+  "mc_intervals": "95% Clopper-Pearson intervals for null tail probabilities",
+  "limitations": [
+    "Incomplete-run snapshot; no claim of 999 completed permutations.",
+    "Completion-based subset may be affected by runtime-related selection.",
+    "Subject bootstrap does not refit overlapping LOSO training sets.",
+    "Rating-shuffle null is not a general test of equal model performance.",
+    "Cross-permutation protocol consistency still requires review of configurations.",
+    "No direct between-representation inference performed by this script."
+  ]
+}
