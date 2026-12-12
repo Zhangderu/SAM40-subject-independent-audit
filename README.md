@@ -1,89 +1,87 @@
 # Subject-Independent Audit of EEG Stress Decoding on SAM40
 
-Code, protocol freeze records, frozen permutation statistics ($B = 603$), and figure generation scripts accompanying our manuscript:
+Code, protocol records, frozen permutation statistics (B = 603), and figure scripts accompanying:
 
-> **Auditing Subject-Independent EEG Stress Decoding Against Task- and Trial-Order Baselines on SAM40**  
-> Deru Zhang$^{\dagger}$, Zhili Song$^{\dagger,*}$  
+> **Beyond task labels: A subject-independent audit of EEG-based stress-rating discrimination in SAM40**  
+> Deru Zhang†*, Zhili Song†  
 > Faculty of Intelligent Technology, Shanghai Institute of Technology, Shanghai 201418, China  
-> $^{\dagger}$These authors contributed equally to this work.  
-> $^{*}$Corresponding author: `ZLSong@sit.edu.cn`
+> † Equal contribution. * Corresponding author: Deru Zhang, `2649228082@qq.com`.
 
----
+## 1. Results and scope
 
-## 1. Overview
+Primary accuracy is the equal-weight mean of 40 held-out participant accuracies, not pooled pair accuracy.
 
-Apparent cross-subject EEG stress decoding performance can be inflated when evaluation targets mix distinct cognitive tasks or ignore systematic rating drift across repeated trials. This repository implements a controlled methodological audit on the 40-participant **SAM40** dataset using:
+| Predictor or contrast                            | Observed result         | B = 603 inference                                                            |
+| ------------------------------------------------ | ----------------------- | ---------------------------------------------------------------------------- |
+| Task/trial-order baseline                        | 54.47%                  | Descriptive bootstrap interval: 44.71%–63.95%                                |
+| Six EEG configurations                           | 43.56%–53.37%           | All raw above-chance p ≥ 0.2086                                              |
+| Highest EEG: time-frequency / PCA64              | 53.37%                  | Against chance: raw p = 0.2086; max-stat p = 0.6672                          |
+| Time-frequency / PCA64 minus order               | −1.10 percentage points | Raw p = 0.5281; max-stat p = 0.7964; descriptive interval: −11.46 to 9.59 pp |
+| Separate trial-classification C-grid sensitivity | AUROC up to 0.8898      | Holm-adjusted p ≥ 0.1909                                                     |
 
-1. **Nested 40-fold leave-one-subject-out (LOSO) cross-validation** across time-domain, frequency-domain, and time-frequency representations (with and without 64-component PCA).
-2. **Within-subject, within-task non-tied stress-rating pair discrimination**, isolating self-reported stress differences from task-identity confounds.
-3. **A zero-EEG `Task_trial_order_baseline`**, quantifying the accuracy achievable solely from fixed task/trial ordering without brain signals.
-4. **Full-pipeline `(participant × task)` block-restricted rating permutation inference** ($B = 603$ frozen completed snapshot) with Phipson–Smyth $+1$ empirical $p$-values, directional Westfall–Young `max-stat` family-wise error control across the six EEG configurations, and Clopper–Pearson 95% Monte Carlo intervals.
+This corrects the previous README's above-chance significance claim and outdated permutation values. Neither above-chance EEG performance nor EEG superiority over order was established at this snapshot. Observed order rankings do not prove population-level superiority, equivalence, or absence of neural stress information. Findings concern this SAM40 cohort, rating target, feature extraction, and linear classifiers, not other EEG stress-recognition datasets or methods. Standalone EEG-versus-order comparison is not a joint-model test of conditional incremental value.
 
-### Key Empirical Summary
+## 2. Pair construction and sample size
 
-| Evaluation Target / Comparison | Best / Reference Result | Statistical Summary ($B = 603$ Snapshot) |
-|---|---|---|
-| **Zero-EEG `Task_trial_order_baseline`** | **54.47%** equal-weight pair accuracy | 95% subject bootstrap CI: `[44.71%, 63.95%]` |
-| **Best EEG configuration (`time_frequency` + `pca64`)**&#8203; | **53.37%** equal-weight pair accuracy | Exceeds 50% chance ($p_{\text{raw}} = 0.0033$, $p_{\text{FWER}} = 0.0116$) |
-| **EEG minus `Task_trial_order_baseline` (`time_frequency` + `pca64`)**&#8203; | **-1.10 percentage points** | Descriptive 95% bootstrap CI: `[-11.46, 9.59]` pp; $p_{\text{raw}} = 0.6788$, $p_{\text{FWER}} = 0.9685$ |
-| **Trial-level classification SVM $C$-grid sensitivity** | AUROC up to **0.8898** | Holm-adjusted $p \ge 0.1909$ across representations |
+The aligned feature stores contain 5,280 windows from 480 epochs (40 participants × four conditions × three repetitions). Only 360 cognitive-task epochs have ratings used here; relaxation supplies no rating pairs.
 
-**Interpretation boundary:**&#8203; Under strict within-task pairwise evaluation, the evaluated linear/PCA EEG pipelines exceed random guessing for several configurations, **but do not establish predictive superiority over the zero-EEG task-and-trial-order baseline**. Because the descriptive confidence interval spans both negative and positive values, this finding demonstrates an unestablished advantage rather than statistical equivalence or the absence of stress-related neural signals.
+- Average eleven window feature vectors within each trial.
+- Within each participant and task, use chronological pairs T1_vs_T2, T1_vs_T3, T2_vs_T3.
+- Input: `x_trial_b - x_trial_a` for a < b. Label 1 means `rating_b > rating_a`; label 0 means lower. Exclude ties. No reverse-pair augmentation.
+- 360 candidate pairs minus 65 ties leave 295 eligible pairs: arithmetic 98, mirror recognition 100, Stroop 97. All 40 participants contribute.
 
----
+All models use identical eligible indices, orientation, and labels. Pairs reuse trials: 295 pairs are not 295 independent observations. The aggregation unit is N = 40 participants; LOSO fold estimates also share training participants. Counts are explicitly checked in `supplementary_experiments/trial_nested_validation/day10_pairwise_dryrun.py`.
 
-## 2. Repository Structure
+## 3. Trial-order baseline
 
-All 145 archived project files are indexed with byte sizes and SHA-256 checksums in `RELEASE_MANIFEST.csv`.
+`DictVectorizer` fits separate one-hot indicators for `task` and `pair_type` on outer training data: three task categories and three trial-pair categories. Inputs contain no EEG, participant ID, rating magnitude, or task-by-position interaction.
 
-```text
-.
-├── src/                                                # Core preprocessing, feature extraction, nested LOSO & leakage audits
-├── supplementary_experiments/
-│   └── trial_nested_validation/                        # Within-task pairwise protocols, order baseline & permutation runners
-├── SAM40_EXISTING_STATS_20261208_115831_982435/        # Frozen B = 603 statistical snapshot & methodological limits
-│   ├── OBSERVED_METRICS.csv                            # Subject-equal-weight observed accuracies & bootstrap CIs
-│   ├── SNAPSHOT_TEST_RESULTS.csv                       # Empirical p-values, max-stat FWER & Clopper-Pearson MC CIs
-│   ├── eeg_minus_chance_NULL.csv                       # Permutation null draws against 50% chance (B = 603)
-│   ├── eeg_minus_trial_order_NULL.csv                  # Permutation null draws against trial-order baseline (B = 603)
-│   ├── SNAPSHOT.json                                   # Frozen snapshot metadata
-│   └── METHODS_AND_LIMITS.json                         # Documented statistical scope and inferential caveats
-├── SAM40_PAPER_FIGURES_REVISED_B603/                   # Manuscript figures (Fig 1-2, Fig S1-S4), LaTeX/CSV tables & script
-│   ├── make_sam40_paper_figures.py                     # Rebuilds figures and formatted tables from frozen snapshot
-│   ├── Table1_observed_performance.csv                 # Exact values reported in Manuscript Table 1
-│   ├── Table2_frozen_permutation_results.csv           # Exact values reported in Manuscript Table 2
-│   ├── PARTICIPANT_CONTRASTS.csv                       # Subject-level paired accuracy contrasts (N = 40)
-│   └── SOURCE_RESULTS.zip                              # Bundled source summaries used for figure/table rendering
-├── SAM40_EXPERIMENT_PROTOCOL_FREEZE_V1.md              # Initial protocol freeze record
-├── SAM40_EXPERIMENT_PROTOCOL_FREEZE_V2.md              # Updated protocol freeze record
-├── SAM40_PROTOCOL_CHANGELOG.md                         # Audit trail of protocol revisions
-├── requirements-restored.txt                           # Python package versions from the execution environment
-└── RELEASE_MANIFEST.csv                                # SHA-256 integrity manifest for all 145 source files
-```
+`LogisticRegression(class_weight="balanced", max_iter=1000, random_state=42)` uses L2-regularized defaults (C = 1, intercept). It fits the 39 training participants without inner tuning and predicts the held-out participant. Ratings determine eligibility and labels, not predictor features. It learns task- and pair-position-associated rating-direction tendencies rather than assuming later trials always have higher stress.
 
----
+## 4. Nested participant-grouped validation
 
-## 3. Reproducibility Scope and Data Availability
+Forty outer LOSO folds hold out all pairs of one participant. Within the other 39 participants, `StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)` groups by participant ID and approximately stratifies pair labels. Every participant's tasks and pairs stay together; inner training/validation participants are disjoint, and the outer participant never enters tuning. Each training participant supplies inner validation predictions once.
 
-### 3.1 Raw EEG Dataset (External Source)
-Raw `.mat` EEG recordings are **not redistributed** in this repository. To run full feature extraction and nested LOSO training from raw signals, obtain the public SAM40 dataset from the original authors:
+C candidates are `{0.01, 0.1, 1, 10}`. Each inner split fits a fresh `StandardScaler`, optional `PCA(n_components=64, random_state=42)`, and `LinearSVC(class_weight="balanced", max_iter=10000, random_state=42)`. Select C using participant-equal-weight accuracy from concatenated inner out-of-fold predictions; ties favor smaller C. Refit on all 39 outer training participants, then test. RAW means standardized features without PCA.
 
-- Ghosh, R., Deb, N., Sengupta, K., Phukan, A., Choudhury, N., Kashyap, S., Phadikar, S., Saha, R., Das, P., Sinha, N., & Dutta, P. (2022). *SAM 40: Dataset of low cost single-channel / 32-channel EEG recordings of 40 subjects during stress-inducing tasks*. **Data in Brief**, 40, 107772. https://doi.org/10.1016/j.dib.2021.107772
+Separate trial-classification C-grid results do not test regularization sensitivity of rating-pair discrimination. Other exploratory protocol-comparison scripts are not substitutes for the main pairwise LOSO engine.
 
-### 3.2 Direct Verification of Manuscript Tables and Figures (No Raw EEG Required)
-Reviewers and readers can directly inspect all summary statistics and regenerate Manuscript Figures 1–2, Supplementary Figures S1–S4, and Tables 1–2 without downloading the raw `.mat` files:
+## 5. Feature reproducibility
 
-1. Install core plotting and tabular dependencies (`numpy`, `pandas`, `matplotlib`, `scipy`; exact environment versions are recorded in `requirements-restored.txt`).
-2. Inspect the frozen $B = 603$ statistical outputs in `SAM40_EXISTING_STATS_20261208_115831_982435/SNAPSHOT_TEST_RESULTS.csv` and `OBSERVED_METRICS.csv`.
-3. Run `SAM40_PAPER_FIGURES_REVISED_B603/make_sam40_paper_figures.py` to regenerate all publication figures and CSV/LaTeX tables from the frozen statistical snapshot.
+After the released preprocessing, feature builders apply trial-local fourth-order Butterworth 1–45 Hz filtering in second-order sections with zero-phase `sosfiltfilt`. Sampling is 128 Hz over 32 channels and 25-s epochs. Eleven 4-s windows (512 samples) start every 2 s (256 samples), from 0 to 20 s. Raw stores are not globally learned-scaled.
 
-### 3.3 Full Pipeline Re-execution (Requires Raw SAM40 Data)
-When re-running preprocessing, feature extraction (`src/`), or permutation workers (`supplementary_experiments/trial_nested_validation/`) from raw SAM40 `.mat` recordings, place the extracted dataset under the expected local `Data/` directory structure and review path configurations in `src/config.py` before execution.
+- **Time, 576 dimensions:** 18 features/channel: mean, standard deviation, variance, RMS, median, minimum, maximum, range, mean absolute value, interquartile range, bias-corrected skewness/Fisher kurtosis, Hjorth mobility/complexity, zero-crossing rate, line length, and mean absolute value/standard deviation of first differences. Hjorth activity duplicates variance and is excluded. The source's introductory comment saying 19 is stale; actual extraction and validation use 18.
+- **Frequency, 512 dimensions:** Welch PSD, Hann window, 256-sample segments, 128-sample overlap, constant detrending, density scaling. Trapezoidal weights integrate delta [1,4), theta [4,8), alpha [8,13), beta [13,30), gamma [30,45] Hz over 1–45 Hz. Per channel: five absolute and five relative powers, normalized spectral entropy, centroid, 90% spectral edge, theta/alpha, beta/alpha, theta/beta ratios.
+- **Time-frequency, 640 dimensions:** Primary features are relative STFT powers, not wavelets. Hann window, nperseg = 128, noverlap = 64, nfft = 128, no detrending, no boundary extension/padding, one-sided PSD scaling. Seven frames split chronologically into four bins (2, 2, 2, 1). Frame-averaged powers are integrated into the same five bands and divided by total 1–45 Hz power within each bin. Flatten channel → band → time: 32 × 5 × 4.
 
----
+Exact formulas and safeguards: `src/time_features.py`, `frequency_features.py`, `psd_utils.py`, `time_frequency_features.py`, `stft_utils.py`, `preprocessing.py`, and `config.py`. Package versions: `requirements-restored.txt`. Trial averaging precedes differencing and fold-fitted scaling/PCA.
 
-## 4. Documented Methodological Notes
+## 6. Why B = 603, and what it does not establish
 
-As recorded in `SAM40_EXISTING_STATS_20261208_115831_982435/METHODS_AND_LIMITS.json`:
-- **Permutation snapshot ($B = 603$):**&#8203; Reported permutation $p$-values correspond to the frozen audit of $B = 603$ completed full-pipeline permutations rather than an idealized 999-run completion; Monte Carlo estimation uncertainty is explicitly quantified via exact 95% Clopper–Pearson intervals.
-- **Subject-level bootstrap intervals:**&#8203; 95% confidence intervals are descriptive percentile intervals from 50,000 paired subject resamples (seed `20261208`) over fixed outer-fold predictions and do not refit overlapping LOSO training sets.
+The planned schedule was 999 permutations. B = 603 is the completed-run archive available at the existing-results snapshot, not a prespecified stopping count or a completed 999-run analysis. `SAM40_EXISTING_STATS_20261208_115831_982435/SNAPSHOT.json` lists IDs **1–431, 563–648, 782–870**, not the first 603 consecutive IDs, and has an empty snapshot error list.
+
+All reported permutation tables and figures use that fixed set. Available records do not establish why other IDs were incomplete or prove completion independent of runtime-related properties. `METHODS_AND_LIMITS.json` flags completion-related selection and the need to review cross-permutation protocol consistency. Freezing ensures traceability, not an outcome-independent stopping mechanism. No resource-limit or significance-based stopping reason is invented.
+
+Each replicate shuffles ratings within participant × task blocks, rebuilds non-tied pairs, and refits all six nested-LOSO EEG pipelines and the baseline. Seed scheme: `SeedSequence([20261112, permutation_id])`. One-sided add-one p-values and directional maximum-statistic adjustment are computed separately within each six-configuration family (EEG minus chance; EEG minus order). Exact 95% Clopper–Pearson intervals quantify Monte Carlo tail-probability uncertainty, not completion-selection uncertainty. The rating-shuffle reference is not a general test of equal model performance; serial dependence can affect its exchangeability assumption.
+
+Bootstrap intervals use 50,000 paired participant resamples (seed 20261208) of fixed held-out values without refitting. These unadjusted descriptive intervals do not account for shared LOSO training sets.
+
+## 7. Files and reproduction
+
+- `src/`: preprocessing, feature extraction, validation, leakage audits.
+- `supplementary_experiments/trial_nested_validation/`: pairwise engine, baseline, permutation scripts, separate exploratory protocols.
+- `SAM40_EXISTING_STATS_20261208_115831_982435/`: frozen observed metrics, null draws, test results, snapshot and limitations metadata.
+- `SAM40_PAPER_FIGURES_REVISED_B603/`: figure-generation script and source tables; `Table2_permutation_tests.tex` contains the reported p-values.
+- Protocol freeze records and changelog preserve historical decisions; later exploration is not prespecified confirmation.
+- `RELEASE_MANIFEST.csv` indexes the original archived release. This documentation update does not regenerate that manifest.
+
+### Existing results, without EEG recordings
+
+Install `numpy`, `pandas`, `matplotlib`, and `scipy`; environment versions are in `requirements-restored.txt`. Inspect frozen `OBSERVED_METRICS.csv` and `SNAPSHOT_TEST_RESULTS.csv`. Use `SAM40_PAPER_FIGURES_REVISED_B603/make_sam40_paper_figures.py` to regenerate displays from existing results, not to run new permutations.
+
+### Full re-execution
+
+Download SAM40 from the original authors; recordings are not redistributed here. Review `src/config.py`, expected `Data/` layout, rating audit, aligned metadata, and feature-store prerequisites before using builders and training/permutation scripts. Installing dependencies alone is insufficient. No training or additional permutation runs were performed for this documentation revision.
+
+Ghosh et al. (2022), *SAM 40: Dataset of low cost single-channel / 32-channel EEG recordings of 40 subjects during stress-inducing tasks*. Data in Brief, 40, 107772. <https://doi.org/10.1016/j.dib.2021.107772>  
+Dataset: <https://doi.org/10.6084/m9.figshare.14562090>
